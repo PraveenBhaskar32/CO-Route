@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd praveen_project && npm install && npm run build",
+  "outputDirectory": "praveen_project/dist",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

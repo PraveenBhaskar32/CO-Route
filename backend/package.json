@@ -1,0 +1,6 @@
+{
+  "name": "co-route-backend",
+  "version": "1.0.0",
+  "description": "CO-Route Backend API with Flask",
+  "main": "app.py"
+}
